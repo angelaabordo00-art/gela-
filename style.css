@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #808000;
+    color: #333;
+}
+
+header {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 1em 0;
+    text-align: center;
+}
+
+nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 1em;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 2em;
+    margin: 1em;
+    background-color: #FFFFFF;
+}
+
+#skills ul {
+    padding: 0;
+    list-style: none;
+}
+
+#skills li {
+    margin-bottom: 0.5em;
+}
+
+.project {
+    margin-bottom: 1em;
+    border: 1px solid #ddd;
+    padding: 1em;
+}
+
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background-color: #000000;
+    color: #fff;
+}
+
+form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+    border: 1px solid #ddd;
+}
+
+input[type="submit"] {
+    background-color: #333;
+    color: #fff;
+    padding: 0.75em 1em;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #555;
+}
+
